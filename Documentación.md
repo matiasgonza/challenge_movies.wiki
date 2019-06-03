@@ -1,10 +1,11 @@
-## EndPoints
+## Consideraciones iniciales
 
-/front-persons
-Retorna un json con todas las personas almacenadas en la aplicación
+<p>Luego de clonar el repositorio ejecutar composer install</p><br>
+<p>Las colecciones poseen paginación</p><br>
 
-/front-person/{person}<br>
-<p>Retorna un json con la persona correspondiente al id pasado por parámetro almacenadas en la aplicación</p>
+### Descripción endpoints
+
+<p>Ejemplo de modelo</p><br>
 <pre>{
     "data": {
         "id": 2,
@@ -19,8 +20,7 @@ Retorna un json con todas las personas almacenadas en la aplicación
     }
 }</pre> <br>
 
-/front-person<br>
-<p>Retorna todas las personas almacenadas en la aplicación</p>
+<p>Ejemplo de colección</p><br>
 <pre>{
     "current_page": 1,
     "data": [
@@ -57,4 +57,18 @@ Retorna un json con todas las personas almacenadas en la aplicación
     "prev_page_url": null,
     "to": 10,
     "total": 57
-}</pre>
+}</pre><br>
+
+/front-persons
+<p>Retorna un json con todas las personas almacenadas en la aplicación</p><br>
+
+/front-person/{person}<br>
+<p>Retorna un json con la persona correspondiente al id pasado por parámetro en la url</p><br>
+
+/front-movies<br>
+<p>Retorna en formato todas las películas almacenadas en la aplicación</p><br>
+
+/front-movies/{movie}<br>
+<p>Retorna un json con la pelicula correspondiente al id pasado por parámetro en la url</p><br>
+
+
