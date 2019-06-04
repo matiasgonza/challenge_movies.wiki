@@ -1,7 +1,12 @@
 ## Consideraciones iniciales
 
-<p>Luego de clonar el repositorio ejecutar composer install</p><br>
-<p>Las colecciones poseen paginación</p><br>
+<p>Luego de clonar el repositorio ejecutar: composer install</p>
+**<strong>Es muy importante ejecutar los seeders definidos</strong>**
+<h5>Los paquetes instalados son:</h5>
+* CORS
+* Laravel Passport
+<br>
+<p>Las colecciones retornadas poseen paginación</p>
 
 ### Descripción endpoints
 
@@ -58,17 +63,11 @@
     "to": 10,
     "total": 57
 }</pre><br>
-
-/front-persons
-<p>Retorna un json con todas las personas almacenadas en la aplicación</p><br>
-
-/front-person/{person}<br>
-<p>Retorna un json con la persona correspondiente al id pasado por parámetro en la url</p><br>
-
-/front-movies<br>
-<p>Retorna en formato todas las películas almacenadas en la aplicación</p><br>
-
-/front-movies/{movie}<br>
-<p>Retorna un json con la pelicula correspondiente al id pasado por parámetro en la url</p><br>
-
+<h4>EndPoit seguros, sin autenticación requerida:</h4>
+<p><strong>api/front-persons : </strong><span>Para retornar un json con todas las personas almacenadas en la aplicación.</span></p>
+<p><strong>api/front-person/{person} : </strong><span>Para retornar un json con la persona correspondiente al id pasado por parámetro en la url.</span></p>
+<p><strong>api/front-movies : </strong><span>Retorna en formato todas las películas almacenadas en la aplicación</span></p>
+<p><strong>api/front-movies/{movie} : </strong><span>Retorna un json con la pelicula correspondiente al id pasado por parámetro en la url.</s[an></p>
+<h4>EndPoit con autenticación requerida:</h4>
+<p><strong>api/login : </strong><span>Para realizar el login(email:mati@gmail.com; password:123123).</span></p>
 
