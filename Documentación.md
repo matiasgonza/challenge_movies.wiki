@@ -67,7 +67,22 @@
 <p><strong>api/front-persons : </strong><span>Para retornar un json con todas las personas almacenadas en la aplicación.</span></p>
 <p><strong>api/front-person/{person} : </strong><span>Para retornar un json con la persona correspondiente al id pasado por parámetro en la url.</span></p>
 <p><strong>api/front-movies : </strong><span>Retorna en formato todas las películas almacenadas en la aplicación</span></p>
-<p><strong>api/front-movies/{movie} : </strong><span>Retorna un json con la pelicula correspondiente al id pasado por parámetro en la url.</s[an></p>
-<h4>EndPoit con autenticación requerida:</h4>
+<p><strong>api/front-movies/{movie} : </strong><span>Retorna un json con la película correspondiente al id pasado por parámetro en la url.</s[an></p>
+<p><strong>api/person/index : </strong><span>Para ver todos los registros de personas.</span></p>
+<p><strong>api/person/{person} : </strong><span>Para ver un registro de persona específico.</span></p>
+<p><strong>api/movie/index : </strong><span>Para ver todos los registros de películas.</span></p>
+<p><strong>api/movie/{movie} : </strong><span>Para ver un registro de películas específico.</span></p>
+<h4>EndPoits con autenticación requerida:</h4>
+<p>Para estas consultas se debe incluir el header "autorization" con el token recibido durante la autenticación</p>
 <p><strong>api/login : </strong><span>Para realizar el login(email:mati@gmail.com; password:123123).</span></p>
+<h5>EndPoints REST</h5>
+<p><strong>api/person/ : </strong><span>Para almacenar un nuevo registro de persona.</span></p>
+<p><strong>api/person/{person} : </strong><span>Para actualizar un registro de persona.</span></p>
+<p><strong>api/person/{person} : </strong><span>Para eliminar un registro de persona.</span></p>
+<p><strong>api/movie/ : </strong><span>Para almacenar un nuevo registro de película.</span></p>
+<p><strong>api/movie/{movie} : </strong><span>Para actualizar un registro de película.</span></p>
+<p><strong>api/movie/{movie} : </strong><span>Para eliminar un registro de película.</span></p>
+<h5>EndPoints con consultas relacionales</h5>
+
+
 
